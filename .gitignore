@@ -1,0 +1,13 @@
+# Virtual Environment
+spotify_env/
+.env
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Datasets (Prevent uploading heavy files)
+*.csv
+Dataset/
+dataset/
